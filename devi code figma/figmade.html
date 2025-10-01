@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    html {
+      scroll-behavior: smooth; /* ✅ Bikin scroll halus */
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+    }
+    section {
+      padding: 40px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    img {
+      max-width: 90%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    nav {
+      background: #222;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      position: sticky; /* ✅ Navbar tetap di atas */
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00bfff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skill">Skill</a>
+    <a href="#sertifikat">Sertifikat</a>
+    <a href="#aguna">Aguna</a>
+    <a href="#fortinet">Fortinet</a>
+    <a href="#ccna">CCNA</a>
+    <a href="#account">Account</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <img src="images/home-1.png" class="home-1" alt="home" />
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <img src="images/about-1.png" class="about-1" alt="about" />
+  </section>
+
+  <!-- Skill Section -->
+  <section id="skill">
+    <img src="images/skill-1.png" class="skill-1" alt="skill" />
+  </section>
+
+  <!-- Sertifikat Section -->
+  <section id="sertifikat">
+    <img src="images/sertifikat-1.png" class="sertifikat-1" alt="sertifikat" />
+  </section>
+
+  <!-- Aguna Section -->
+  <section id="aguna">
+    <img src="images/aguna-1.png" class="aguna-1" alt="aguna" />
+  </section>
+
+  <!-- Fortinet Section -->
+  <section id="fortinet">
+    <img src="images/fortinet-1.png" class="fortinet-1" alt="fortinet" />
+  </section>
+
+  <!-- CCNA Section -->
+  <section id="ccna">
+    <img src="images/ccna-1.png" class="ccna-1" alt="ccna" />
+  </section>
+
+  <!-- Account Section -->
+  <section id="account">
+    <img src="images/accont-1.png" class="accont-1" alt="account" />
+  </section>
+
+</body>
+</html>
